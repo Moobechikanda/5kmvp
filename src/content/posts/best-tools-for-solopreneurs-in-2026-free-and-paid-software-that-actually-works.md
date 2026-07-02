@@ -6,7 +6,7 @@ description: Discover the best tools for solopreneurs in 2026 — CRM, automatio
   design, invoicing, and AI tools, plus decision frameworks and stacks by
   business stage.
 author: moobe pretorius chikanda
-category: guide
+category: Ai Tools
 date: 2026-07-02
 updated: 2026-07-02
 draft: false
