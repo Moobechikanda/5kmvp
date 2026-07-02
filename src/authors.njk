@@ -1,0 +1,35 @@
+---
+layout: base.njk
+title: Authors
+description: Meet the team behind 5kmvp.
+permalink: /authors/
+---
+
+<section class="bg-muted/30">
+  <div class="container mx-auto px-4 py-12">
+    <nav class="mb-6 flex items-center gap-2 text-sm text-muted-foreground">
+      <a href="/" class="hover:text-foreground">Home</a>
+      <span>/</span>
+      <span class="text-foreground">Authors</span>
+    </nav>
+
+    <h1 class="mb-4 text-4xl font-bold md:text-5xl">Authors</h1>
+    <p class="text-lg text-muted-foreground max-w-2xl">
+      Meet the experts sharing insights on solopreneur tools and software.
+    </p>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-12">
+  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {% for author in collections.authors %}
+    <a href="/authors/{{ author.data.slug }}/" class="group block rounded-xl border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/50">
+      <div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
+        <span class="text-2xl font-bold text-primary">{{ author.data.name.charAt(0) }}</span>
+      </div>
+      <h3 class="mb-2 text-lg font-semibold group-hover:text-primary transition-colors">{{ author.data.name }}</h3>
+      <p class="text-sm text-muted-foreground line-clamp-2">{{ author.data.bio }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>

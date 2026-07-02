@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Search
+---
+
+<h1 class="mb-8 text-4xl font-bold">Search 5kmvp</h1>
+
+<input id="search" type="text" placeholder="Search articles..." class="w-full rounded-lg border px-4 py-2 mb-4" />
+
+<div id="results"></div>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+
+<script>
+  let search = new PagefindUI({
+    element: "#results",
+    showSubResults: true
+  });
+</script>

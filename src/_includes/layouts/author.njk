@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /authors/{{ name | slugify }}/
+---
+
+<section class="bg-muted/30">
+  <div class="container mx-auto px-4 py-12">
+    <nav class="mb-6 flex items-center gap-2 text-sm text-muted-foreground">
+      <a href="/" class="hover:text-foreground">Home</a>
+      <span>/</span>
+      <a href="/authors/" class="hover:text-foreground">Authors</a>
+      <span>/</span>
+      <span class="text-foreground">{{ name }}</span>
+    </nav>
+
+    <div class="mx-auto max-w-4xl">
+      <div class="mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-primary/10">
+        <span class="text-3xl font-bold text-primary">{{ name.charAt(0) }}</span>
+      </div>
+
+      <h1 class="mb-4 text-4xl font-bold md:text-5xl">{{ name }}</h1>
+
+      <p class="text-lg text-muted-foreground max-w-2xl">{{ bio }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-12">
+  <div class="mx-auto max-w-4xl">
+    <h2 class="mb-6 text-3xl font-bold">Articles</h2>
+
+    <ul class="space-y-4">
+      {% for post in collections.articles %}
+        {% if post.data.author == name %}
+        <li>
+          <a href="{{ post.url }}" class="block rounded-lg border p-6 hover:border-primary/50 transition-colors">
+            <h3 class="text-xl font-semibold hover:text-primary mb-2">{{ post.data.title }}</h3>
+            <p class="text-sm text-muted-foreground">{{ post.data.type | capitalize }} • {{ post.date | dateFormat }} • {{ post.content | readingTime }} min read</p>
+          </a>
+        </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</section>

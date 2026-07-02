@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://solopreneurtools.com/sitemap.xml
+
+Sitemap: https://5kmvp.com/sitemap.xml

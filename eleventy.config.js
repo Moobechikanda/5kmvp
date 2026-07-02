@@ -1,9 +1,17 @@
 import eleventyPluginSyntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
 import markdownIt from 'markdown-it';
+import sitemap from "@quasibit/eleventy-plugin-sitemap";
+import { readFileSync } from 'fs';
+const authorsData = JSON.parse(readFileSync('./src/_data/authors.json', 'utf-8'));
 
 export default function(eleventyConfig) {
   // Add plugins
   eleventyConfig.addPlugin(eleventyPluginSyntaxHighlight);
+  eleventyConfig.addPlugin(sitemap, {
+    sitemap: {
+      hostname: "https://5kmvp.com"
+    }
+  });
 
   // Passthrough copy for static assets
   eleventyConfig.addPassthroughCopy('src/assets');
@@ -57,6 +65,13 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addCollection('sitemapPages', function(collectionApi) {
     return collectionApi.getAll().filter(item => !item.data.draft);
+  });
+
+  eleventyConfig.addCollection('authors', function(collectionApi) {
+    return authorsData.map(author => ({
+      data: author,
+      url: `/authors/${author.slug}/`
+    }));
   });
 
   // Filters
@@ -138,6 +153,17 @@ export default function(eleventyConfig) {
       return date.toISOString().split('T')[0];
     }
     return date.toLocaleDateString('en-US');
+  });
+
+  eleventyConfig.addFilter("related", function(collection, current, limit = 3) {
+    if (!collection) return [];
+
+    return collection
+      .filter(item =>
+        item.url !== current.url &&
+        item.data.type === current.data.type
+      )
+      .slice(0, limit);
   });
 
   // Shortcodes

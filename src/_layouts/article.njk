@@ -59,6 +59,23 @@ layout: base.njk
         </div>
       </div>
       {% endif %}
+
+      <section class="mt-12 border-t pt-8">
+        <h3 class="mb-4 text-2xl font-bold">Related Articles</h3>
+
+        {% set related = collections.articles | related(page, 3) %}
+
+        <ul class="space-y-4">
+          {% for post in related %}
+            <li>
+              <a href="{{ post.url }}" class="block rounded-lg border p-4 hover:border-primary/50 transition-colors">
+                <h4 class="text-lg font-semibold hover:text-primary">{{ post.data.title }}</h4>
+                <p class="text-sm text-muted-foreground mt-1">{{ post.data.type | capitalize }} • {{ post.date | dateFormat }}</p>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
     </div>
 
   </div>
