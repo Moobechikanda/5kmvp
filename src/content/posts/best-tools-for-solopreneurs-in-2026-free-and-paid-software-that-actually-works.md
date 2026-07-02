@@ -32,7 +32,7 @@ This pillar guide covers everything you need to know about solopreneur tools in 
 
 Let's build your solopreneur operating system.
 
- 
+
 
 ### Table of Contents
 
@@ -473,7 +473,7 @@ Yes. Social media platforms change algorithms and can ban you. Your website is t
 
 **How much should I spend on hosting?**
 
-Under $10/month is fine for most solopreneurs. Hostinger (~$3/mo) and SiteGround (~$3 to $15/mo) are solid options. Avoid $1/mo hosting, since it tends to be slow and unreliable.
+Under $10/month is fine for most solopreneurs. Hostinger (~~$3/mo) and SiteGround (~~$3 to $15/mo) are solid options. Avoid $1/mo hosting, since it tends to be slow and unreliable.
 
 ### Email Marketing
 
@@ -515,10 +515,7 @@ Your action plan:
 4. Connect them with automation only when manual repetition hurts.
 5. Review quarterly. Cancel what you don't use.
 
-
-
 TL;DR — best tools for solopreneurs 2026 by category: workspace is Notion (free); CRM is HubSpot (free); project management is ClickUp (free) or Notion; design is Canva (free or Pro); email is Kit or Sender (free); automation is Zapier or Make; invoicing is FreshBooks or Wave (free); website is Hostinger (~$3/mo); AI is ChatGPT Plus ($20/mo); scheduling is Calendly (free).
 
 Start with the free stack. Upgrade only when you hit real limitations. Build systems, not tool collections.
 
- 
