@@ -359,6 +359,10 @@ Related: [Best Tools for Solopreneurs to Scale Service Businesses](https://claud
 | Stripe | Payments | Online transactions |
 
 
+
+
+![](/images/uploads/solopreneur-tool-stack-infographic.png)
+
 ## FAQ
 
 ### Basics and Selection
