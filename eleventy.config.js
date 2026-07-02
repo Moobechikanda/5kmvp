@@ -1,17 +1,11 @@
 import eleventyPluginSyntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
 import markdownIt from 'markdown-it';
-import sitemap from "@quasibit/eleventy-plugin-sitemap";
 import { readFileSync } from 'fs';
 const authorsData = JSON.parse(readFileSync('./src/_data/authors.json', 'utf-8'));
 
 export default function(eleventyConfig) {
   // Add plugins
   eleventyConfig.addPlugin(eleventyPluginSyntaxHighlight);
-  eleventyConfig.addPlugin(sitemap, {
-    sitemap: {
-      hostname: "https://5kmvp.com"
-    }
-  });
 
   // Passthrough copy for static assets
   eleventyConfig.addPassthroughCopy('src/assets');
