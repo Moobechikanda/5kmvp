@@ -17,6 +17,27 @@ export default function(eleventyConfig) {
 
   // Collections (aggregate posts from the unified content tree)
   const getPostDate = (item) => item?.data?.date || item?.data?.pubDate;
+  const normalizeType = (value) => {
+    const normalized = String(value || '').toLowerCase().trim();
+    const typeMap = {
+      guide: 'guides',
+      guides: 'guides',
+      review: 'reviews',
+      reviews: 'reviews',
+      comparison: 'comparisons',
+      comparisons: 'comparisons',
+      tool: 'tools',
+      tools: 'tools',
+      news: 'tools'
+    };
+
+    return typeMap[normalized] || 'tools';
+  };
+  const normalizeCategory = (value) => String(value || '')
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 
   eleventyConfig.addCollection('articles', function(collectionApi) {
     return collectionApi.getFilteredByGlob('src/content/posts/*.md')
@@ -32,17 +53,23 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addCollection('guides', function(collectionApi) {
     return collectionApi.getFilteredByGlob('src/content/posts/*.md')
-      .filter(item => !item.data.draft && item.data.type === 'Guide');
+      .filter(item => !item.data.draft && normalizeType(item.data.type) === 'guides');
   });
 
   eleventyConfig.addCollection('reviews', function(collectionApi) {
     return collectionApi.getFilteredByGlob('src/content/posts/*.md')
-      .filter(item => !item.data.draft && item.data.type === 'Review');
+      .filter(item => !item.data.draft && normalizeType(item.data.type) === 'reviews');
   });
 
   eleventyConfig.addCollection('comparisons', function(collectionApi) {
     return collectionApi.getFilteredByGlob('src/content/posts/*.md')
-      .filter(item => !item.data.draft && item.data.type === 'Comparison');
+      .filter(item => !item.data.draft && normalizeType(item.data.type) === 'comparisons');
+  });
+
+  eleventyConfig.addCollection('tools', function(collectionApi) {
+    return collectionApi.getFilteredByGlob('src/content/posts/*.md')
+      .filter(item => !item.data.draft && normalizeType(item.data.type) === 'tools')
+      .sort((a, b) => new Date(getPostDate(b)) - new Date(getPostDate(a)));
   });
 
   eleventyConfig.addCollection('allTags', function(collectionApi) {
@@ -81,12 +108,41 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addFilter('filterByCategory', function(array, category) {
     if (!Array.isArray(array)) return [];
-    return array.filter(item => item.data.category === category);
+    return array.filter(item => normalizeCategory(item.data.category) === normalizeCategory(category));
   });
 
   eleventyConfig.addFilter('filterByTag', function(array, tag) {
     if (!Array.isArray(array)) return [];
     return array.filter(item => item.data.tags && item.data.tags.includes(tag));
+  });
+
+  eleventyConfig.addFilter('adjacentPosts', function(collection, currentUrl) {
+    if (!Array.isArray(collection) || !currentUrl) {
+      return { previous: null, next: null };
+    }
+
+    const currentIndex = collection.findIndex(item => item.url === currentUrl);
+    if (currentIndex === -1) {
+      return { previous: null, next: null };
+    }
+
+    const newer = currentIndex > 0 ? collection[currentIndex - 1] : null;
+    const older = currentIndex < collection.length - 1 ? collection[currentIndex + 1] : null;
+
+    return {
+      previous: older,
+      next: newer
+    };
+  });
+
+  eleventyConfig.addFilter('relatedByCategory', function(collection, currentUrl, category, limit = 3) {
+    if (!Array.isArray(collection) || !category) return [];
+
+    const normalizedCategory = normalizeCategory(category);
+    return collection
+      .filter(item => item.url !== currentUrl)
+      .filter(item => normalizeCategory(item?.data?.category) === normalizedCategory)
+      .slice(0, limit);
   });
 
   eleventyConfig.addFilter('getAllTags', function(articles) {

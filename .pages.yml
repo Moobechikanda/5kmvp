@@ -10,7 +10,7 @@ content:
     filename: "{primary}.md"
 
     view:
-      fields: [title, type, date, draft]
+      fields: [title, type, category, date, draft]
 
     fields:
       - name: title
@@ -25,11 +25,12 @@ content:
       - name: type
         label: Article Type
         type: select
+        required: true
         options:
-          - Guide
-          - Review
-          - Comparison
-          - News
+          - guides
+          - reviews
+          - comparisons
+          - tools
 
       - name: description
         label: Meta Description
@@ -37,15 +38,32 @@ content:
 
       - name: image
         label: Featured Image
-        type: image
+        type: object
+        fields:
+          - name: url
+            label: Image
+            type: image
+          - name: alt
+            label: Alt Text
+            type: text
+            required: false
 
       - name: author
         label: Author
         type: text
+        default: admin
 
       - name: category
         label: Category
-        type: text
+        type: select
+        required: true
+        options:
+          - AI Tools
+          - Productivity
+          - Automation
+          - Design
+          - Finance
+          - Marketing
 
       - name: tags
         label: Tags

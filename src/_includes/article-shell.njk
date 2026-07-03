@@ -1,0 +1,101 @@
+<article class="min-h-screen">
+  <section class="border-b bg-muted/20">
+    <div class="container mx-auto px-4 py-8">
+      <a href="javascript:history.back()" class="inline-flex items-center gap-3 rounded-lg border bg-background px-3 py-2 text-sm font-medium transition-colors hover:bg-muted" aria-label="Go back to the previous page">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary-foreground"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+        </div>
+        <span>Back</span>
+      </a>
+      <script>
+        (function() {
+          var backLink = document.currentScript && document.currentScript.previousElementSibling;
+          if (!backLink || !document.referrer) return;
+          try {
+            var referrerUrl = new URL(document.referrer);
+            if (referrerUrl.origin === window.location.origin) {
+              backLink.setAttribute('href', document.referrer);
+            }
+          } catch (e) {
+            // Keep history fallback when referrer is unavailable.
+          }
+        })();
+      </script>
+      <h1 class="mt-6 max-w-4xl text-3xl font-bold leading-tight md:text-4xl">{{ title }}</h1>
+      {% if description %}
+      <p class="mt-3 max-w-3xl text-muted-foreground">{{ description }}</p>
+      {% endif %}
+      <div class="mt-4 flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
+        {% if type %}<span class="rounded-full bg-primary/10 px-3 py-1 font-medium text-primary">{{ type | capitalize }}</span>{% endif %}
+        {% if category %}<span>{{ category | replace('-', ' ') | title }}</span>{% endif %}
+        {% if pubDate or date %}<span>• {{ (pubDate or date) | dateFormat }}</span>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section class="container mx-auto px-4 py-10">
+    <div class="mx-auto max-w-3xl">
+      <div class="prose prose-neutral max-w-none">
+        {{ content | safe }}
+      </div>
+
+      {% set relatedLinks = [
+        { label: 'All Articles', href: '/articles/' },
+        { label: 'Browse Categories', href: '/categories/' },
+        { label: 'Tools', href: '/tools/' }
+      ] %}
+
+      <div class="mt-10 rounded-xl border bg-card p-6">
+        <h2 class="text-xl font-semibold">Related Options</h2>
+        <div class="mt-4 flex flex-wrap gap-3">
+          {% for item in relatedLinks %}
+          <a href="{{ item.href }}" class="rounded-lg border px-3 py-2 text-sm font-medium transition-colors hover:bg-muted">{{ item.label }}</a>
+          {% endfor %}
+          {% if category %}
+          <a href="/categories/{{ category }}/" class="rounded-lg border px-3 py-2 text-sm font-medium transition-colors hover:bg-muted">More in {{ category | replace('-', ' ') | title }}</a>
+          {% endif %}
+          {% if type %}
+          <a href="/{{ type }}/" class="rounded-lg border px-3 py-2 text-sm font-medium transition-colors hover:bg-muted">More {{ type | capitalize }}</a>
+          {% endif %}
+        </div>
+      </div>
+
+      {% set relatedPosts = collections.articles | relatedByCategory(page.url, category, 3) %}
+      {% if relatedPosts.length %}
+      <div class="mt-10">
+        <h2 class="text-xl font-semibold">Related Articles</h2>
+        <div class="mt-4 grid gap-4 md:grid-cols-3">
+          {% for post in relatedPosts %}
+          <a href="{{ post.url }}" class="rounded-xl border bg-card p-4 transition-colors hover:bg-muted/40">
+            <p class="line-clamp-2 text-sm font-medium">{{ post.data.title }}</p>
+            <p class="mt-2 text-xs text-muted-foreground">{{ (post.data.pubDate or post.data.date) | dateFormat }}</p>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% set neighbors = collections.articles | adjacentPosts(page.url) %}
+      {% if neighbors.previous or neighbors.next %}
+      <nav class="mt-10 grid gap-4 border-t pt-6 md:grid-cols-2" aria-label="Article navigation">
+        <div>
+          {% if neighbors.previous %}
+          <a href="{{ neighbors.previous.url }}" class="group block rounded-xl border p-4 transition-colors hover:bg-muted/40">
+            <p class="text-xs uppercase tracking-wide text-muted-foreground">Previous post</p>
+            <p class="mt-1 font-medium group-hover:text-primary">{{ neighbors.previous.data.title }}</p>
+          </a>
+          {% endif %}
+        </div>
+        <div>
+          {% if neighbors.next %}
+          <a href="{{ neighbors.next.url }}" class="group block rounded-xl border p-4 text-left transition-colors hover:bg-muted/40 md:text-right">
+            <p class="text-xs uppercase tracking-wide text-muted-foreground">Next post</p>
+            <p class="mt-1 font-medium group-hover:text-primary">{{ neighbors.next.data.title }}</p>
+          </a>
+          {% endif %}
+        </div>
+      </nav>
+      {% endif %}
+    </div>
+  </section>
+</article>

@@ -26,10 +26,9 @@
       <div>
         <h3 class="mb-4 font-semibold">Categories</h3>
         <ul class="space-y-2 text-sm text-muted-foreground">
-          <li><a href="/categories/productivity" class="hover:text-foreground">Productivity</a></li>
-          <li><a href="/categories/automation" class="hover:text-foreground">Automation</a></li>
-          <li><a href="/categories/ai-tools" class="hover:text-foreground">AI Tools</a></li>
-          <li><a href="/categories/finance" class="hover:text-foreground">Finance</a></li>
+          {% for category in categories %}
+          <li><a href="/categories/{{ category.slug }}" class="hover:text-foreground">{{ category.name }}</a></li>
+          {% endfor %}
         </ul>
       </div>
 
