@@ -34,7 +34,7 @@ Service businesses depend heavily on client relationships, communication, lead m
 
 Fragmented data and disconnected workflows are consistently cited as among the biggest operational problems small businesses face, especially when trying to implement automation and AI systems.
 
-This is why successful solopreneurs build a connected operational stack instead of relying on disconnected apps. If you already read the complete guide on [best automation tools for solopreneurs](https://claude.ai/posts/automation-tools-solopreneurs-scale-2026/), this article expands specifically on tools designed for service delivery, client management, and scalable operations.
+This is why successful solopreneurs build a connected operational stack instead of relying on disconnected apps. If you already read the complete guide on [best automation tools for solopreneurs](https://www.5kmvp.com/tools/best-automation-tools-solopreneurs-scale-2026/), this article expands specifically on tools designed for service delivery, client management, and scalable operations.
 
 ## The Five Core Systems Every Service Solopreneur Needs
 
@@ -72,7 +72,7 @@ What makes HubSpot powerful is visibility. Instead of managing client relationsh
 
 **Pricing:** free tier available.
 
-For a deeper breakdown of CRM systems specifically for solo businesses, see the [CRM tools guide for solopreneurs](https://claude.ai/posts/best-crm-tools-for-solopreneurs-2026/).
+For a deeper breakdown of CRM systems specifically for solo businesses, see the [CRM tools guide for solopreneurs](https://www.5kmvp.com/tools/best-crm-tools-for-solopreneurs-2026/).
 
 ### HoneyBook — Best All-in-One Client Management Tool
 
@@ -88,7 +88,7 @@ Bonsai is optimized specifically for solo service providers. It connects proposa
 
 Many solopreneurs underestimate how much operational friction destroys scalability. Bonsai reduces administrative switching between tools.
 
-Related: [Best tools for managing leads, client communication, and payments as a solopreneur](https://claude.ai/posts/best-tools-managing-leads-client-communication-payments-solopreneur/)
+Related: [Best tools for managing leads, client communication, and payments as a solopreneur](https://www.5kmvp.com/tools/best-tools-for-managing-leads-client-communication-and-payments-as-a-solopreneur-2026/)
 
 ## Best Project Management Tools for Service Delivery
 

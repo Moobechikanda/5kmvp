@@ -305,7 +305,3 @@ For serious content creators, Premium is worth it for:
 The $12/month (annual) investment prevents costly errors, improves communication, and elevates professionalism.
 
 **Start**: Free tier today. Upgrade to Premium within 2 weeks once you see the value.
-
----
-
-*Note: We recommend tools based on actual usefulness for solopreneurs. Some links may be affiliate links at no cost to you.*

@@ -301,7 +301,3 @@ Canva Pro is a must-have for any solopreneur who needs visual content. The combi
 The background remover and brand kit alone justify the subscription. Add in the presentation and video capabilities, and you've got your entire design workflow covered.
 
 **Start**: Try the free version. Upgrade within a week once you see the potential.
-
----
-
-*Disclosure: We test and review tools independently. Some links may be affiliate links that support our work at no cost to you.*

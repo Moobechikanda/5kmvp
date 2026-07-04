@@ -39,6 +39,8 @@
         {{ content | safe }}
       </div>
 
+      {% include "affiliate-disclosure.njk" %}
+
       {% set relatedLinks = [
         { label: 'All Articles', href: '/articles/' },
         { label: 'Browse Categories', href: '/categories/' },

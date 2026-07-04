@@ -384,7 +384,3 @@ The main limitations:
 - Growing business may need more
 
 **Recommendation**: Start with the free plan. If you're actively posting on 3+ platforms, upgrade to Essentials within the first month. The unlimited scheduling and expanded analytics are worth the small investment.
-
----
-
-*Disclosure: We independently review tools. Some links may be affiliate links that support our work at no extra cost to you.*

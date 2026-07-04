@@ -27,6 +27,10 @@ content:
         type: select
         required: true
         options:
+          - Guide
+          - Review
+          - Comparison
+          - Tool
           - guides
           - reviews
           - comparisons
@@ -58,12 +62,24 @@ content:
         type: select
         required: true
         options:
+          - ai-tools
+          - productivity
+          - automation
+          - design
+          - finance
+          - marketing
+          - writing
+          - comparison
+          - informational
+          - Informational
+          - Ai Tools
           - AI Tools
           - Productivity
           - Automation
           - Design
           - Finance
           - Marketing
+          - Writing
 
       - name: tags
         label: Tags

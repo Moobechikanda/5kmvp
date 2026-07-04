@@ -85,7 +85,23 @@ export default function(eleventyConfig) {
   });
 
   eleventyConfig.addCollection('sitemapPages', function(collectionApi) {
-    return collectionApi.getAll().filter(item => !item.data.draft);
+    const excludedUrls = new Set(['/feed.xml', '/robots.txt', '/sitemap.xml']);
+    const seen = new Set();
+
+    return collectionApi
+      .getAll()
+      .filter((item) => {
+        if (item?.data?.draft) return false;
+        if (!item?.url || excludedUrls.has(item.url)) return false;
+
+        // Only include generated HTML pages, never source-path or non-page outputs.
+        if (!item.outputPath || !item.outputPath.endsWith('.html')) return false;
+        if (item.url.includes('/content/posts/')) return false;
+
+        if (seen.has(item.url)) return false;
+        seen.add(item.url);
+        return true;
+      });
   });
 
   eleventyConfig.addCollection('authors', function(collectionApi) {

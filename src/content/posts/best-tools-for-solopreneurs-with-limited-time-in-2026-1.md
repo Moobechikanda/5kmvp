@@ -62,7 +62,7 @@ For many founders, AI now functions as an operational assistant rather than just
 
 **Pricing:** $20/month.
 
-Related: [Best automation tools for solopreneurs in 2026](https://www.5kmvp.com/posts/automation-tools-solopreneurs-scale-2026/)
+Related: [Best automation tools for solopreneurs in 2026](https://www.5kmvp.com/tools/best-automation-tools-solopreneurs-scale-2026/)
 
 ### Grammarly — Best Editing Assistant
 
@@ -96,7 +96,7 @@ HubSpot centralizes contacts, pipelines, email tracking, meeting history, and fo
 
 The biggest time-saving benefit is context retention. Instead of reconstructing conversations manually, all client interactions are centralized in one searchable place.
 
-For a more detailed CRM comparison, read the [best tools for managing leads, client communication, and payments as a solopreneur](https://www.5kmvp.com/posts/best-tools-managing-leads-client-communication-payments-solopreneur).
+For a more detailed CRM comparison, read the [best tools for managing leads, client communication, and payments as a solopreneur](https://www.5kmvp.com/tools/best-tools-for-managing-leads-client-communication-and-payments-as-a-solopreneur-2026/).
 
 ### Pipedrive — Best Lightweight Sales CRM
 
