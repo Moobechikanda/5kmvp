@@ -22,7 +22,7 @@ schema:
   enableFaqSchema: true
   enableReviewSchema: true
 ---
-# Best Tools for Managing Leads, Client Communication, and Payments as a Solopreneur 
+# Best Tools for Managing Leads, Client Communication, and Payments as a Solopreneur
 
 The **best tools for managing leads, client communication, and payments as a solopreneur** solve a problem unique to one-person businesses: you are the sales team, the account manager, the billing department, and the customer support desk, all at once.
 
