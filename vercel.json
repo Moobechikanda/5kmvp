@@ -1,5 +1,57 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "_site",
-  "framework": null
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/comparisons/notion-vs-obsidian",
+      "destination": "/comparisons/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/7-best-project-management-tools-for-solopreneurs-in-2026",
+      "destination": "/guides/7-best-project-management-tools-for-solopreneurs-in-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-invoicing-tools-for-solopreneurs-in-2026",
+      "destination": "/guides/best-invoicing-tools-for-solopreneurs/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-social-media-tools-for-solopreneurs-in-2026-honest-guide",
+      "destination": "/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-tools-for-managing-leads-client-communication-and-payments-as-a-solopreneur-2026",
+      "destination": "/tools/best-tools-for-managing-leads-client-communication-and-payments-as-a-solopreneur-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-tools-for-solopreneurs-in-2026-free-and-paid-software-that-actually-works",
+      "destination": "/guides/best-tools-for-solopreneurs/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-tools-for-solopreneurs-with-limited-time-in-2026-1",
+      "destination": "/tools/best-tools-for-solopreneurs-with-limited-time-in-2026-1/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/best-tools-to-build-an-mvp-as-a-solopreneur-in-2026",
+      "destination": "/tools/best-tools-to-build-an-mvp-as-a-solopreneur-in-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system",
+      "destination": "/guides/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/",
+      "permanent": true
+    },
+    {
+      "source": "/content/posts/launch-announcement",
+      "destination": "/guides/best-automation-tools-solopreneurs-scale-2026/",
+      "permanent": true
+    }
+  ]
 }
