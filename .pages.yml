@@ -27,10 +27,11 @@ content:
         type: select
         required: true
         options:
-          - guides
-          - reviews
-          - comparisons
-          - tools
+          values:
+            - guides
+            - reviews
+            - comparisons
+            - tools
 
       - name: description
         label: Excerpt / Meta Description
@@ -63,7 +64,8 @@ content:
         type: select
         required: true
         options:
-          - admin
+          values:
+            - admin
         default: admin
 
       - name: category
@@ -71,13 +73,14 @@ content:
         type: select
         required: true
         options:
-          - ai-tools
-          - productivity
-          - automation
-          - design
-          - finance
-          - marketing
-          - writing
+          values:
+            - ai-tools
+            - productivity
+            - automation
+            - design
+            - finance
+            - marketing
+            - writing
 
       - name: tags
         label: Tags
@@ -123,10 +126,11 @@ content:
         label: Pricing Model
         type: select
         options:
-          - Free
-          - Freemium
-          - Paid
-          - Enterprise
+          values:
+            - Free
+            - Freemium
+            - Paid
+            - Enterprise
 
       - name: startingPrice
         label: Starting Price
