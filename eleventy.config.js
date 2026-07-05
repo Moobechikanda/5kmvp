@@ -38,6 +38,42 @@ export default function(eleventyConfig) {
     .trim()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
+  const isHtmlOutput = (item) => Boolean(item?.outputPath && item.outputPath.endsWith('.html'));
+  const isDraft = (item) => Boolean(item?.data?.draft);
+  const isNoIndex = (item) => Boolean(item?.data?.noindex);
+  const isPost = (item) => String(item?.inputPath || '').includes('src/content/posts/');
+  const isCategoryPage = (item) => typeof item?.url === 'string' && item.url.startsWith('/categories/');
+
+  const excludedExactUrls = new Set([
+    '/feed.xml',
+    '/robots.txt',
+    '/sitemap.xml',
+    '/sitemap-pages.xml',
+    '/sitemap-posts.xml',
+    '/sitemap-categories.xml',
+    '/affiliate-disclaimer/',
+    '/cookie-policy/',
+    '/privacy-policy/',
+    '/terms-of-use/',
+    '/search/',
+    '/authors/'
+  ]);
+
+  const excludedPrefixes = ['/tags/', '/page/'];
+
+  const isExcludedUrl = (url) => {
+    if (!url) return true;
+    if (excludedExactUrls.has(url)) return true;
+    return excludedPrefixes.some((prefix) => url.startsWith(prefix));
+  };
+
+  const isIndexableSitemapItem = (item) => {
+    if (isDraft(item) || isNoIndex(item)) return false;
+    if (!item?.url || isExcludedUrl(item.url)) return false;
+    if (!isHtmlOutput(item)) return false;
+    if (item.url.includes('/content/posts/')) return false;
+    return true;
+  };
 
   eleventyConfig.addCollection('articles', function(collectionApi) {
     return collectionApi.getFilteredByGlob('src/content/posts/*.md')
@@ -84,20 +120,40 @@ export default function(eleventyConfig) {
     return Array.from(tags).sort();
   });
 
-  eleventyConfig.addCollection('sitemapPages', function(collectionApi) {
-    const excludedUrls = new Set(['/feed.xml', '/robots.txt', '/sitemap.xml']);
+  eleventyConfig.addCollection('sitemapPosts', function(collectionApi) {
     const seen = new Set();
 
     return collectionApi
       .getAll()
+      .filter((item) => isIndexableSitemapItem(item) && isPost(item))
       .filter((item) => {
-        if (item?.data?.draft) return false;
-        if (!item?.url || excludedUrls.has(item.url)) return false;
+        if (seen.has(item.url)) return false;
+        seen.add(item.url);
+        return true;
+      });
+  });
 
-        // Only include generated HTML pages, never source-path or non-page outputs.
-        if (!item.outputPath || !item.outputPath.endsWith('.html')) return false;
-        if (item.url.includes('/content/posts/')) return false;
+  eleventyConfig.addCollection('sitemapCategories', function(collectionApi) {
+    const seen = new Set();
 
+    return collectionApi
+      .getAll()
+      .filter((item) => isIndexableSitemapItem(item) && isCategoryPage(item))
+      .filter((item) => {
+        if (seen.has(item.url)) return false;
+        seen.add(item.url);
+        return true;
+      });
+  });
+
+  eleventyConfig.addCollection('sitemapPages', function(collectionApi) {
+    const seen = new Set();
+
+    return collectionApi
+      .getAll()
+      .filter((item) => isIndexableSitemapItem(item))
+      .filter((item) => !isPost(item) && !isCategoryPage(item))
+      .filter((item) => {
         if (seen.has(item.url)) return false;
         seen.add(item.url);
         return true;

@@ -1,0 +1,14 @@
+---
+permalink: /sitemap-categories.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>{{ site.site.url }}/categories/</loc>
+  </url>
+  {% for category in categories %}
+  <url>
+    <loc>{{ site.site.url }}/categories/{{ category.slug }}/</loc>
+  </url>
+  {% endfor %}
+</urlset>

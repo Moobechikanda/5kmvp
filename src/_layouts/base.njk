@@ -16,16 +16,16 @@
 
   <meta name="description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}{{ description | default(site.site.description) }}{% endif %}">
 
-  <link rel="canonical" href="{% if seo and seo.canonical %}{{ seo.canonical }}{% else %}{{ site.site.url }}{{ page.url }}{% endif %}">
+  <link rel="canonical" href="{% if seo and seo.canonical %}{{ seo.canonical }}{% elseif canonical %}{{ canonical }}{% else %}{{ site.site.url }}{{ page.url }}{% endif %}">
 
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://5kmvp.com{{ page.url }}">
   <meta property="og:title" content="{% if seo and seo.title %}{{ seo.title }}{% else %}{{ title }}{% endif %}">
   <meta property="og:description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}{{ description | default(site.site.description) }}{% endif %}">
-  {% if seo and seo.ogImage %}
-  <meta property="og:image" content="{{ seo.ogImage }}">
-  {% elseif image %}
-  <meta property="og:image" content="{{ image }}">
+  {% set fallbackImageUrl = image.url if image and image.url else image %}
+  {% set socialImageUrl = seo.ogImage if seo and seo.ogImage else fallbackImageUrl %}
+  {% if socialImageUrl %}
+  <meta property="og:image" content="{{ socialImageUrl }}">
   {% endif %}
   <meta property="og:site_name" content="{{ site.site.name }}">
   <meta property="og:locale" content="{{ site.site.locale | default('en_US') }}">
@@ -33,10 +33,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{% if seo and seo.title %}{{ seo.title }}{% else %}{{ title }}{% endif %}">
   <meta name="twitter:description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}{{ description | default(site.site.description) }}{% endif %}">
-  {% if seo and seo.ogImage %}
-  <meta name="twitter:image" content="{{ seo.ogImage }}">
-  {% elseif image %}
-  <meta name="twitter:image" content="{{ image }}">
+  {% if socialImageUrl %}
+  <meta name="twitter:image" content="{{ socialImageUrl }}">
   {% endif %}
 
   {% if seo and seo.noindex %}

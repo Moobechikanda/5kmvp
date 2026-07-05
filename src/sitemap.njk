@@ -2,13 +2,14 @@
 permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for page in collections.sitemapPages %}
-  {% if page.url and page.url != '/feed.xml' and page.url != '/robots.txt' and page.url != '/sitemap.xml' %}
-  <url>
-    <loc>{{ site.site.url }}{{ page.url }}</loc>
-    <lastmod>{{ page.date | default(page.data.updated) | dateFormat('iso') }}</lastmod>
-  </url>
-  {% endif %}
-  {% endfor %}
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>{{ site.site.url }}/sitemap-pages.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>{{ site.site.url }}/sitemap-posts.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>{{ site.site.url }}/sitemap-categories.xml</loc>
+  </sitemap>
+</sitemapindex>

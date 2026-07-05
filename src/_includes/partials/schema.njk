@@ -1,16 +1,25 @@
-{% if title %}
+{% set isArticlePost = type and title %}
+{% set schemaTitle = seo.title if seo and seo.title else title %}
+{% set schemaDescription = seo.description if seo and seo.description else (description | default(site.site.description)) %}
+{% set publishedDate = pubDate if pubDate else date %}
+{% set modifiedDate = lastUpdated if lastUpdated else (updated if updated else publishedDate) %}
+{% if image and image.url %}
+  {% set schemaImage = image.url %}
+{% elif image %}
+  {% set schemaImage = image %}
+{% else %}
+  {% set schemaImage = null %}
+{% endif %}
+
+{% if isArticlePost %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": {{ (seo.title if seo and seo.title else title) | dump | safe }},
-  "description": {{ (seo.description if seo and seo.description else description | default(site.site.description)) | dump | safe }},
-  "datePublished": {{ (date if date else pubDate) | dump | safe }},
-  {% if lastUpdated %}
-  "dateModified": {{ lastUpdated | dump | safe }},
-  {% else %}
-  "dateModified": {{ (date if date else pubDate) | dump | safe }},
-  {% endif %}
+  "headline": {{ schemaTitle | dump | safe }},
+  "description": {{ schemaDescription | dump | safe }},
+  "datePublished": {{ publishedDate | dateFormat('iso') | dump | safe }},
+  "dateModified": {{ modifiedDate | dateFormat('iso') | dump | safe }},
   "author": {
     "@type": "Person",
     "name": {{ (author if author else site.site.author) | dump | safe }}
@@ -27,22 +36,25 @@
     "@type": "WebPage",
     "@id": "{{ site.site.url }}{{ page.url }}"
   }
-  {% if image %},
+  {% if schemaImage %},
   "image": [
-    "{{ site.site.url }}{{ image }}"
+    "{{ schemaImage if schemaImage.startsWith('http') else site.site.url + schemaImage }}"
   ]
   {% endif %}
 }
 </script>
 
-{% if rating %}
+{% if (schema and schema.enableReviewSchema != false and type == 'reviews') or (not schema and type == 'reviews') %}
+{% if rating or tool or title %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Review",
+  "name": {{ schemaTitle | dump | safe }},
+  "reviewBody": {{ schemaDescription | dump | safe }},
   "reviewRating": {
     "@type": "Rating",
-    "ratingValue": "{{ rating }}",
+    "ratingValue": "{{ rating | default(5) }}",
     "bestRating": "5"
   },
   "author": {
@@ -59,8 +71,9 @@
 }
 </script>
 {% endif %}
+{% endif %}
 
-{% if faq and faq.length %}
+{% if (schema and schema.enableFaqSchema != false and faq and faq.length) or (not schema and faq and faq.length) %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -82,6 +95,7 @@
 </script>
 {% endif %}
 
+{% if isArticlePost %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -97,8 +111,8 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "{{ type }}",
-      "item": "{{ site.site.url }}/{{ type | lower }}s/"
+      "name": "{{ type | capitalize }}",
+      "item": "{{ site.site.url }}/{{ type }}/"
     },
     {
       "@type": "ListItem",
@@ -110,4 +124,5 @@
   ]
 }
 </script>
+{% endif %}
 {% endif %}

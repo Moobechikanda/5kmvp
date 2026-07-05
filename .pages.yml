@@ -4,17 +4,17 @@ media:
 
 content:
   - name: posts
-    label: Articles
+    label: Articles (WordPress Style)
     type: collection
     path: src/content/posts
     filename: "{primary}.md"
 
     view:
-      fields: [title, type, category, date, draft]
+      fields: [title, type, category, author, date, draft, featured]
 
     fields:
       - name: title
-        label: Title
+        label: Post Title (H1)
         type: text
         required: true
 
@@ -27,18 +27,15 @@ content:
         type: select
         required: true
         options:
-          - Guide
-          - Review
-          - Comparison
-          - Tool
           - guides
           - reviews
           - comparisons
           - tools
 
       - name: description
-        label: Meta Description
+        label: Excerpt / Meta Description
         type: textarea
+        required: true
 
       - name: image
         label: Featured Image
@@ -47,14 +44,26 @@ content:
           - name: url
             label: Image
             type: image
+            required: true
           - name: alt
-            label: Alt Text
+            label: Alt Text (Required)
+            type: text
+            required: true
+          - name: caption
+            label: Caption
+            type: text
+            required: false
+          - name: credit
+            label: Credit
             type: text
             required: false
 
       - name: author
         label: Author
-        type: text
+        type: select
+        required: true
+        options:
+          - admin
         default: admin
 
       - name: category
@@ -69,29 +78,21 @@ content:
           - finance
           - marketing
           - writing
-          - comparison
-          - informational
-          - Informational
-          - Ai Tools
-          - AI Tools
-          - Productivity
-          - Automation
-          - Design
-          - Finance
-          - Marketing
-          - Writing
 
       - name: tags
         label: Tags
         type: list
+        required: false
 
       - name: date
-        label: Published
+        label: Publish Date
         type: date
+        required: true
 
       - name: updated
-        label: Updated
+        label: Last Updated
         type: date
+        required: false
 
       - name: draft
         label: Draft
@@ -109,17 +110,17 @@ content:
         required: false
 
       - name: tool
-        label: Tool Name
+        label: Reviewed Tool Name
         type: text
         required: false
 
       - name: officialWebsite
-        label: Official Website
+        label: Official Website URL
         type: text
         required: false
 
       - name: pricing
-        label: Pricing
+        label: Pricing Model
         type: select
         options:
           - Free
@@ -161,7 +162,7 @@ content:
             type: textarea
 
       - name: seo
-        label: SEO
+        label: SEO Settings
         type: object
         fields:
           - name: title
@@ -187,25 +188,75 @@ content:
             type: image
             required: false
 
+      - name: schema
+        label: Structured Data
+        type: object
+        fields:
+          - name: enableFaqSchema
+            label: Enable FAQ Schema
+            type: boolean
+            default: true
+          - name: enableReviewSchema
+            label: Enable Review Schema (for review posts)
+            type: boolean
+            default: true
+
       - name: body
-        label: Content
+        label: Content (Rich Text Editor)
         type: rich-text
+        required: true
+        options:
+          heading_levels: [1, 2, 3, 4, 5, 6]
 
   - name: pages
-    label: Pages
+    label: Static Pages
     type: collection
     path: src/content/pages
     filename: "{primary}.md"
 
+    view:
+      fields: [title, slug]
+
     fields:
       - name: title
+        label: Page Title (H1)
         type: text
+        required: true
 
       - name: slug
+        label: Slug
         type: text
+        required: true
+
+      - name: description
+        label: Meta Description
+        type: textarea
+        required: false
+
+      - name: seo
+        label: SEO Settings
+        type: object
+        fields:
+          - name: title
+            label: SEO Title
+            type: text
+          - name: description
+            label: SEO Description
+            type: textarea
+          - name: canonical
+            label: Canonical URL
+            type: text
+          - name: noindex
+            label: No Index
+            type: boolean
+            default: false
 
       - name: body
+        label: Content (Rich Text Editor)
         type: rich-text
+        required: true
+        options:
+          heading_levels: [1, 2, 3, 4, 5, 6]
 
   - name: authors
     label: Authors
@@ -213,12 +264,25 @@ content:
     path: src/content/authors
     filename: "{primary}.md"
 
+    view:
+      fields: [name]
+
     fields:
       - name: name
+        label: Name
         type: text
+        required: true
 
       - name: bio
+        label: Bio
         type: textarea
+        required: true
 
       - name: avatar
+        label: Avatar
         type: image
+
+      - name: website
+        label: Website
+        type: text
+        required: false
