@@ -14,7 +14,7 @@ category: finance
 date: 2026-07-03
 updated: 2026-07-03
 draft: false
-featured: false
+featured: true
 lastUpdated: 2026-07-03
 seo:
   noindex: false
