@@ -36,7 +36,9 @@ Recommending these tools to a solopreneur is like recommending a commercial kitc
 
 The tools that actually work for solopreneurs share three characteristics: a usable free plan, a learning curve under one day, and features that solve real one-person problems, not features designed for teams of 10.
 
-Social media is also just one piece of a solopreneur's tool stack. For the complete picture of tools across every business category, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/).
+Social media is also just one piece of a solopreneur's tool stack. For the complete picture of tools across every business category, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/).
+
+If you want to improve content quality and consistency, combine your scheduler with the platforms in our [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/) guide.
 
 ## The Social Media Stack by Business Stage
 
@@ -205,7 +207,9 @@ The goal is not to be on social media all day. It's to maintain a consistent pre
 
 **Friday — review (about 15 minutes):** check analytics for the week, save the top-performing post for reference, and add a few content ideas to your Notion backlog for next week.
 
-For the productivity systems behind this kind of workflow, see the guide on [how solopreneurs stay productive and grow their business](https://www.5kmvp.com/tools/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/).
+For the productivity systems behind this kind of workflow, see the guide on [how solopreneurs stay productive and grow their business](https://www.5kmvp.com/guides/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/).
+
+To reduce publishing busywork further, connect this workflow with automations from [best automation tools for solopreneurs](https://www.5kmvp.com/guides/best-automation-tools-solopreneurs-scale-2026/).
 
 ## Which Platforms Should Solopreneurs Actually Be On?
 
@@ -287,5 +291,5 @@ Don't pay for tools until your free plan limits you. Don't add platforms until y
 
 Social media is a growth channel, not a full-time job. Treat it like one.
 
-Social media tools are one part of a solopreneur's complete tech stack. For the full picture organized by business stage, including email marketing, CRM, invoicing, automation, and SEO tools, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/).
+Social media tools are one part of a solopreneur's complete tech stack. For the full picture organized by business stage, including email marketing, CRM, invoicing, automation, and SEO tools, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/).
 

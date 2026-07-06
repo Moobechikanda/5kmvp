@@ -85,7 +85,7 @@ Community data from [r/solopreneur](https://www.reddit.com/r/solopreneur/) and [
 
 In the early stage, roughly 0 to 6 months in, spending tends to run $0 to $20 per month, mostly on free plans, with focus on Notion, Canva, and one email tool. In the growth stage, around 6 to 18 months, spending rises to $50 to $100 per month as solopreneurs add paid email marketing, invoicing, and CRM tools, along with their first automation investment. In the scaling stage, 18 months and beyond, spending typically reaches $100 to $200 per month for SEO tools, advanced automation, and AI subscriptions, with founders becoming more selective about ROI per tool.
 
-The most common complaint is overpaying for tools during the early stage before the business justifies the cost. The staged stack approach in our [best tools for solopreneurs guide](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) directly addresses this, matching tool selection to business stage rather than buying everything at once.
+The most common complaint is overpaying for tools during the early stage before the business justifies the cost. The staged stack approach in our [best tools for solopreneurs guide](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) directly addresses this, matching tool selection to business stage rather than buying everything at once.
 
 ## The Tool Categories Solopreneurs Are Cutting
 
@@ -103,7 +103,7 @@ One of the most consistent findings from solopreneur research is that tools are 
 
 Solopreneurs adopt tools but rarely invest time in learning to use them well. A [Notion](https://www.notion.so/) account with three pages is not the same as a Notion workspace that runs a business. A [Zapier](https://zapier.com/) account with one zap is not the same as an automation stack that saves significant time every week.
 
-This is why our [productivity guide for solopreneurs](https://www.5kmvp.com/tools/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/) emphasizes building systems, not just collecting tools. The system is what creates leverage. The tool is just the infrastructure for the system.
+This is why our [productivity guide for solopreneurs](https://www.5kmvp.com/guides/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/) emphasizes building systems, not just collecting tools. The system is what creates leverage. The tool is just the infrastructure for the system.
 
 ## What Market Demand Signals for Solopreneurs
 
@@ -115,7 +115,7 @@ Second, the bar for what a solopreneur can accomplish alone keeps rising. A solo
 
 The solopreneurs who win are not the ones with the most tools. They are the ones who have mastered a small set of tools and used them to build systems that compound over time.
 
-For the specific tools that deliver the highest ROI at each stage, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/). For the productivity systems that make those tools effective, read [how solopreneurs stay productive and grow their business](https://www.5kmvp.com/tools/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/).
+For the specific tools that deliver the highest ROI at each stage, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/). For the productivity systems that make those tools effective, read [how solopreneurs stay productive and grow their business](https://www.5kmvp.com/guides/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/).
 
 ## Frequently Asked Questions
 
@@ -139,7 +139,7 @@ Often, yes, particularly in the early stage. The most common pattern is buying s
 
 Expensive all-in-one social media management tools, enterprise CRMs, and AI writing wrappers (tools that charge premium prices to access the same AI models available directly for less). Solopreneurs are consolidating to leaner, cheaper stacks.
 
-For the complete tool stack organized by business stage, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/). To understand the programming and technical skills behind these tools, read our guide on [market demand for programming languages and solopreneur tools](https://www.5kmvp.com/tools/market-demand-for-programming-languages-and-solopreneur-tools-in-2026/).
+For the complete tool stack organized by business stage, see the [best tools for solopreneurs in 2026](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/). To understand the programming and technical skills behind these tools, read our guide on [market demand for programming languages and solopreneur tools](https://www.5kmvp.com/guides/market-demand-for-programming-languages-and-solopreneur-tools-in-2026/).
 
 
 

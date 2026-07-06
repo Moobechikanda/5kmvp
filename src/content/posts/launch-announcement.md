@@ -38,6 +38,8 @@ The **best automation tools for solopreneurs** eliminate repetitive work, system
 
 If your goal is to build a scalable one-person business, automation is no longer optional—it's infrastructure.
 
+For the full stack across all categories, see our pillar guide on [best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/). If you are specifically optimizing execution workflows, pair this with [best project management tools for solopreneurs](https://www.5kmvp.com/guides/best-project-management-tools-for-solopreneurs/).
+
 
 
 ### Table of Contents

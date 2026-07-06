@@ -46,7 +46,7 @@ Before reviewing specific tools, it helps to understand the three distinct syste
 
 **Lead management** means tracking prospects from first inquiry through proposal and signed contract — this is your sales pipeline. **Client communication** means organizing conversations, project updates, feedback, and documents so nothing gets lost across email threads. **Payment management** covers invoicing, collecting payments, handling international transfers, and staying on top of what is owed and when.
 
-Most tools focus on one of these. The best tools for solopreneurs either do all three well or connect seamlessly with tools that cover the others. This is exactly why building a thoughtful [solopreneur tool stack](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) matters — you need each system to reinforce the others, not compete with them.
+Most tools focus on one of these. The best tools for solopreneurs either do all three well or connect seamlessly with tools that cover the others. This is exactly why building a thoughtful [solopreneur tool stack](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) matters — you need each system to reinforce the others, not compete with them.
 
 ## Best Tools for Managing Leads as a Solopreneur
 
@@ -130,7 +130,7 @@ While not a communication tool in the traditional sense, Notion serves as the op
 
 Notion works best as the internal layer, where you organize client notes, project briefs, and internal documentation, while tools like HoneyBook or Calendly handle the client-facing communication.
 
-For a deeper look at how Notion fits into the full solopreneur tool stack, the [project management tools guide](https://www.5kmvp.com/tools/7-best-project-management-tools-for-solopreneurs-in-2026/) covers how to structure client workspaces effectively.
+For a deeper look at how Notion fits into the full solopreneur tool stack, the [project management tools guide](https://www.5kmvp.com/guides/best-project-management-tools-for-solopreneurs/) covers how to structure client workspaces effectively.
 
 ## Best Tools for Payment Management as a Solopreneur
 
@@ -184,7 +184,7 @@ Best-of-breed stacks combine a CRM like HubSpot with a communication tool like C
 
 The right choice depends on your stage. Most solopreneurs starting out benefit from an all-in-one tool that covers the basics without requiring technical setup. As the business grows and specific pain points emerge — international payments, complex pipelines, high-volume email — specialist tools can replace or supplement the all-in-one.
 
-For a full breakdown of tool selection by business stage, the [complete solopreneur tools guide](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) covers exactly which tools to add and when.
+For a full breakdown of tool selection by business stage, the [complete solopreneur tools guide](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) covers exactly which tools to add and when.
 
 ## Recommended Stack by Business Stage
 
@@ -208,7 +208,7 @@ Does it create a professional client experience? Branded portals, professional p
 
 Does it scale with your business? A tool that works perfectly at five clients but breaks at twenty is not a foundation, it is a temporary fix.
 
-For solopreneurs who also need a strong CRM specifically, the [CRM tools guide for solopreneurs](https://www.5kmvp.com/tools/best-crm-tools-for-solopreneurs-2026/) covers the top dedicated CRM options with a detailed comparison of features and pricing.
+For solopreneurs who also need a strong CRM specifically, the [CRM tools guide for solopreneurs](https://www.5kmvp.com/guides/best-crm-tools-for-solopreneurs-2026/) covers the top dedicated CRM options with a detailed comparison of features and pricing.
 
 ## Frequently Asked Questions
 
@@ -234,5 +234,5 @@ Three things reduce late payments significantly: offering online payment options
 
 **What CRM do most solopreneurs use?**
 
-HubSpot is the most widely used CRM among solopreneurs due to its generous free tier. Among paid all-in-one options, HoneyBook and Bonsai lead for service-based businesses. For solopreneurs who want a dedicated design-focused client experience, the [design tools guide](https://www.5kmvp.com/tools/best-design-tools-solopreneurs-smbs-2026/) covers how to create branded client-facing materials that complement any CRM.
+HubSpot is the most widely used CRM among solopreneurs due to its generous free tier. Among paid all-in-one options, HoneyBook and Bonsai lead for service-based businesses. For solopreneurs who want a dedicated design-focused client experience, the [design tools guide](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/) covers how to create branded client-facing materials that complement any CRM.
 

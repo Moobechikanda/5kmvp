@@ -211,7 +211,7 @@ Not every solopreneur needs the same tools. Here are stacks tailored to specific
 
 **Verdict:** HubSpot wins for most solopreneurs because of the generous free tier and built-in meeting scheduler.
 
-For a deeper CRM analysis, see [Best CRM Tools for Solopreneurs in 2026](https://www.5kmvp.com/tools/best-crm-tools-for-solopreneurs-2026/).
+For a deeper CRM analysis, see [Best CRM Tools for Solopreneurs in 2026](https://www.5kmvp.com/guides/best-crm-tools-for-solopreneurs-2026/).
 
 ### Automation Comparison: Zapier vs Make vs n8n
 
@@ -228,7 +228,7 @@ For a deeper CRM analysis, see [Best CRM Tools for Solopreneurs in 2026](https:/
 
 **Verdict:** Start with Zapier. Move to Make when your workflows need branching logic.
 
-See [Best Automation Tools for Solopreneurs](https://www.5kmvp.com/tools/best-automation-tools-solopreneurs-scale-2026/) for workflow examples.
+See [Best Automation Tools for Solopreneurs](https://www.5kmvp.com/guides/best-automation-tools-solopreneurs-scale-2026/) for workflow examples.
 
 ### Project Management Comparison
 
@@ -245,7 +245,7 @@ See [Best Automation Tools for Solopreneurs](https://www.5kmvp.com/tools/best-au
 
 **Verdict:** Notion for solopreneurs who want an all-in-one system. ClickUp for advanced task management. Trello for simplicity.
 
-Check [Best Project Management Tools for Solopreneurs](https://www.5kmvp.com/tools/7-best-project-management-tools-for-solopreneurs-in-2026/) for more details.
+Check [Best Project Management Tools for Solopreneurs](https://www.5kmvp.com/guides/best-project-management-tools-for-solopreneurs/) for more details.
 
 ## Best Tools by Category
 
@@ -255,7 +255,7 @@ Notion isn't just a note-taking app. It's the operating system for your entire s
 
 Why it's the best: flexible databases, a massive template ecosystem, and the ability to scale from simple to-do lists to complex workflows.
 
-Related: [How Solopreneurs Stay Productive and Grow Their Business](https://www.5kmvp.com/tools/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/)
+Related: [How Solopreneurs Stay Productive and Grow Their Business](https://www.5kmvp.com/guides/how-solopreneurs-stay-productive-in-2026-and-grow-their-business-proven-system/)
 
 ### Best CRM: HubSpot
 
@@ -273,7 +273,7 @@ Alternatives: Notion (all-in-one), Trello (simplicity), Asana (teams).
 
 Before Canva, solopreneurs either paid designers or made ugly assets themselves. The free plan gives thousands of templates, while Pro ($12.99/mo) adds a background remover, brand kit, and AI generation.
 
-Related: [Best Design Tools for Solopreneurs and SMBs](https://www.5kmvp.com/tools/best-design-tools-solopreneurs-smbs-2026/).
+Related: [Best Design Tools for Solopreneurs and SMBs](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/).
 
 ### Best Email Marketing: Kit
 
@@ -283,13 +283,13 @@ Kit (formerly ConvertKit) is built for creators, with a free plan up to 1,000 su
 
 Automation is the closest thing to cloning yourself. Zapier is beginner-friendly, while Make is more powerful and often cheaper.
 
-Deep dive: [Best Automation Tools for Solopreneurs](https://www.5kmvp.com/tools/best-automation-tools-solopreneurs-scale-2026/).
+Deep dive: [Best Automation Tools for Solopreneurs](https://www.5kmvp.com/guides/best-automation-tools-solopreneurs-scale-2026/).
 
 ### Best Invoicing: FreshBooks
 
 Chasing payments is soul-crushing. FreshBooks automates the cycle with professional invoices that include a pay-now button, automatic reminders, and expense tracking. Free alternative: Wave Accounting.
 
-Related: [Best Invoicing Tools for Solopreneurs](https://www.5kmvp.com/tools/best-invoicing-tools-for-solopreneurs/).
+Related: [Best Invoicing Tools for Solopreneurs](https://www.5kmvp.com/guides/best-invoicing-tools-for-solopreneurs/).
 
 ### Best Website Hosting: Hostinger
 
@@ -348,7 +348,9 @@ Add: ClickUp, Kit, FreshBooks, Canva Pro.
 
 Add: Make/Zapier, ChatGPT Plus.
 
-Related: [Best Tools for Solopreneurs to Scale Service Businesses](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/-to-scale-service-based-business-2026/).
+Related: [Best Tools for Solopreneurs to Scale Service Businesses](https://www.5kmvp.com/tools/best-tools-for-solopreneurs-to-scale-a-service-based-business-in-2026/).
+
+Also useful: [Best Business Management Tools for Solopreneurs](https://www.5kmvp.com/guides/best-business-management-tools-for-solopreneurs-in-2026-top-10-picks-reviewed/), [Best Social Media Tools for Solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/), and [Best Tools for Solopreneurs With Limited Time](https://www.5kmvp.com/tools/best-tools-for-solopreneurs-with-limited-time-in-2026-1/).
 
 ---
 

@@ -54,8 +54,8 @@
   "reviewBody": {{ schemaDescription | dump | safe }},
   "reviewRating": {
     "@type": "Rating",
-    "ratingValue": "{{ rating | default(5) }}",
-    "bestRating": "5"
+    "ratingValue": {{ (rating | default(5)) | int }},
+    "bestRating": 5
   },
   "author": {
     "@type": "Person",

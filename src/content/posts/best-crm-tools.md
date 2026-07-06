@@ -30,7 +30,7 @@ The **best CRM tools for solopreneurs** are no longer just contact databases —
 
 Whether you're managing leads, clients, consulting projects, or customer onboarding, the right CRM system can dramatically improve your workflow efficiency.
 
-If you're already building your business systems stack, these CRM platforms work well alongside the tools covered in our guide to the [best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/).
+If you're already building your business systems stack, these CRM platforms work well alongside the tools covered in our guide to the [best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/).
 
 This guide breaks down the top CRM tools based on usability, automation, AI capabilities, affordability, and real-world value for solopreneurs.
 
@@ -83,7 +83,7 @@ These tools help you:
 - Improve sales workflows
 - Scale operations without hiring a team
 
-Many solo founders combine these CRM systems with audience-building platforms like the ones covered in our guide to the [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/).
+Many solo founders combine these CRM systems with audience-building platforms like the ones covered in our guide to the [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/).
 
 ## Quick Comparison Table
 
@@ -120,7 +120,7 @@ Modern CRM tools now use AI to automate repetitive work such as:
 
 The goal is to reduce administrative work so you can focus on growth and client delivery.
 
-Many founders also combine CRM systems with content and branding workflows using platforms discussed in our [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/tools/best-design-tools-solopreneurs-smbs-2026/) guide.
+Many founders also combine CRM systems with content and branding workflows using platforms discussed in our [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/) guide.
 
 ## AI CRM Tools Are Changing Solo Businesses
 
@@ -144,7 +144,7 @@ Modern platforms can now:
 
 For solopreneurs, these tools save hours every week.
 
-AI workflows become even more powerful when connected to your marketing and design systems, especially if you already use some of the [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) and modern AI design platforms.
+AI workflows become even more powerful when connected to your marketing and design systems, especially if you already use some of the [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) and modern AI design platforms.
 
 ## Best CRM Tools for Solopreneurs in 2026
 
@@ -220,7 +220,7 @@ Dubsado is built specifically for service-based businesses.
 
 **Best for:** Consultants, creatives, coaches, and freelancers.
 
-Creative founders often pair Dubsado with visual branding workflows using the [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/tools/best-design-tools-solopreneurs-smbs-2026/).
+Creative founders often pair Dubsado with visual branding workflows using the [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/).
 
 ### 6. Orvo – Best for Consultants
 
@@ -261,7 +261,7 @@ Your ideal CRM depends on your workflow.
 - **Consultants:** Try Orvo.
 - **Advanced AI workflows:** Add eesel AI.
 
-Your CRM should also integrate smoothly with your content, branding, and marketing stack, especially if you already rely on the [best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) to run your business efficiently.
+Your CRM should also integrate smoothly with your content, branding, and marketing stack, especially if you already rely on the [best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) to run your business efficiently.
 
 ## Watch: CRM Systems for Small Businesses
 
@@ -288,7 +288,7 @@ Watch here: [https://www.youtube.com/watch?v=Zho4JQx1n6Y](https://www.youtube.co
 - Multiple integrations: HubSpot
 - Project management workflows: Monday CRM
 
-A modern CRM stack performs best when combined with strong content systems and branding workflows like those covered in our [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) and [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/tools/best-design-tools-solopreneurs-smbs-2026/) guides.
+A modern CRM stack performs best when combined with strong content systems and branding workflows like those covered in our [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) and [best design tools for solopreneurs and SMBs](https://www.5kmvp.com/guides/best-design-tools-solopreneurs-smbs-2026/) guides.
 
 ## Final Thoughts
 

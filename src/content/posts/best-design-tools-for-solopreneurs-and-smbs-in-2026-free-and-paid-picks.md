@@ -30,7 +30,7 @@ The **best design tools for solopreneurs and SMBs**  are no longer optional — 
 
 Whether you're building a brand, running ads, or creating daily content, your design stack directly impacts your speed, consistency, and growth.
 
-This guide breaks down the best tools based on usability, affordability, and real-world performance in modern solopreneur workflows. If you are building a complete business systems stack, these tools work closely with platforms covered in our guide to the [best tools for solopreneurs.](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/)
+This guide breaks down the best tools based on usability, affordability, and real-world performance in modern solopreneur workflows. If you are building a complete business systems stack, these tools work closely with platforms covered in our guide to the [best tools for solopreneurs.](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/)
 
 ## What Are the Best Design Tools for Solopreneurs and SMBs?
 
@@ -38,7 +38,7 @@ The best design tools for solopreneurs and SMBs in 2026 include Canva, Adobe Exp
 
 These tools help you create marketing content faster, build consistent branding, design without hiring designers, and scale visual output efficiently.
 
-Many founders also combine these platforms with audience-building systems like the ones covered in our guide to the [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/).
+Many founders also combine these platforms with audience-building systems like the ones covered in our guide to the [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/).
 
 ## Quick Comparison Table
 
@@ -61,7 +61,7 @@ AI has completely changed design workflows for solopreneurs. Instead of starting
 
 Key AI tools worth knowing include Canva Magic Studio, Adobe Firefly, Brandmark AI, and VistaCreate AI. These tools are ideal for founders who value speed over perfection.
 
-Many solopreneurs combine AI design tools with automation and marketing systems like the [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) to scale content production efficiently.
+Many solopreneurs combine AI design tools with automation and marketing systems like the [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) to scale content production efficiently.
 
 ## Best Design Tools for Solopreneurs and SMBs
 
@@ -71,7 +71,7 @@ Canva is the most widely used design tool because of its simplicity. Its drag-an
 
 **Best for:** social media, ads, and marketing content.
 
-Canva works especially well for founders already using the [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) to distribute content consistently.
+Canva works especially well for founders already using the [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) to distribute content consistently.
 
 ### Adobe Express — Best for Branding
 
@@ -99,7 +99,7 @@ VistaCreate is built for fast content production, with animated templates, brand
 
 **Best for:** Instagram, ads, and content creators.
 
-VistaCreate pairs naturally with scheduling and automation platforms covered in our [best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) guide.
+VistaCreate pairs naturally with scheduling and automation platforms covered in our [best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/) guide.
 
 ### Pixlr — Best for Quick Editing
 
@@ -123,7 +123,7 @@ Vector Magic converts logos into scalable vector formats.
 
 Your choice depends on your stage. Beginners should start with Canva and Pixlr. In the growth stage, move to Adobe Express and Figma. Advanced teams can add Affinity Designer for professional vector work.
 
-Your ideal stack should also integrate smoothly with the [best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) so your workflows remain connected as your business grows.
+Your ideal stack should also integrate smoothly with the [best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) so your workflows remain connected as your business grows.
 
 ## Watch: Recommended Tools for Small Business Systems
 
@@ -137,13 +137,13 @@ Watch here: [https://www.youtube.com/watch?v=GCMdLB82FXg](https://www.youtube.co
 
 **By output needs:** Canva for social media, Figma for UI/UX, and Adobe Express for branding.
 
-Many businesses also combine these platforms with the systems covered in our [best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/) guide to create more efficient workflows.
+Many businesses also combine these platforms with the systems covered in our [best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/) guide to create more efficient workflows.
 
 ## Internal Resources
 
-- [Best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/)
-- [Best social media tools for solopreneurs](https://www.5kmvp.com/tools/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/)
-- [Market demand for solopreneur tools](https://www.5kmvp.com/tools/market-demand-for-solopreneur-tools-in-2026-what-the-data-shows/)
+- [Best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/)
+- [Best social media tools for solopreneurs](https://www.5kmvp.com/guides/best-social-media-tools-for-solopreneurs-in-2026-honest-guide/)
+- [Market demand for solopreneur tools](https://www.5kmvp.com/guides/market-demand-for-solopreneur-tools-in-2026-what-the-data-shows/)
 - [Tools to build an MVP](https://www.5kmvp.com/tools/best-tools-to-build-an-mvp-as-a-solopreneur-in-2026/)
 
 ## Final Thoughts

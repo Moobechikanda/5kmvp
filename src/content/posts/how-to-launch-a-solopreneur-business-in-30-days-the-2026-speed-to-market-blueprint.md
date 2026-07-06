@@ -81,7 +81,7 @@ Speed wins for three reasons:
 
 Market feedback arrives faster — you learn what customers actually want, not what you think they want. Momentum compounds daily, since each small win builds psychological fuel for the next step. And opportunity costs decrease, because every month spent planning is a month competitors capture market share.
 
-Related: [Best tools for solopreneurs](https://www.5kmvp.com/tools/best-tools-for-solopreneurs/)
+Related: [Best tools for solopreneurs](https://www.5kmvp.com/guides/best-tools-for-solopreneurs/)
 
 ## The 30-Day Launch Framework: Week-by-Week Breakdown
 
@@ -269,7 +269,7 @@ Essential resources organized by launch phase.
 
 **Launch phase:** lemlist or [Instantly.ai](http://Instantly.ai) for cold email outreach, Buffer or Hypefury for social media scheduling, [Cal.com](http://Cal.com) for meeting scheduling, and Zapier for workflow automation.
 
-Related: [Market demand for solopreneur tools](https://www.5kmvp.com/tools/market-demand-for-solopreneur-tools-in-2026-what-the-data-shows/) and [Best CRM tools for solopreneurs](https://www.5kmvp.com/tools/best-crm-tools-for-solopreneurs-2026/)
+Related: [Market demand for solopreneur tools](https://www.5kmvp.com/guides/market-demand-for-solopreneur-tools-in-2026-what-the-data-shows/) and [Best CRM tools for solopreneurs](https://www.5kmvp.com/guides/best-crm-tools-for-solopreneurs-2026/)
 
 ## Your 30-Day Launch Checklist
 
