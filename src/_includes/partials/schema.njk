@@ -46,7 +46,7 @@
 }
 </script>
 
-{% if isReviewPost and schema and schema.enableReviewSchema != false and rating is defined and rating is not none %}
+{% if isReviewPost and (not schema or schema.enableReviewSchema != false) and rating is defined and rating is not none %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
