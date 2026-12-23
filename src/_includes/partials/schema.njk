@@ -1,4 +1,6 @@
 {% set isArticlePost = type and title %}
+{% set normalizedType = type | default('') | lower %}
+{% set isReviewPost = normalizedType == 'review' or normalizedType == 'reviews' %}
 {% set schemaTitle = seo.title if seo and seo.title else title %}
 {% set schemaDescription = seo.description if seo and seo.description else (description | default(site.site.description)) %}
 {% set publishedDate = pubDate if pubDate else date %}
@@ -44,8 +46,7 @@
 }
 </script>
 
-{% if (schema and schema.enableReviewSchema != false and type == 'reviews') or (not schema and type == 'reviews') %}
-{% if rating or tool or title %}
+{% if isReviewPost and (not schema or schema.enableReviewSchema != false) and rating is defined and rating is not none %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,7 +55,7 @@
   "reviewBody": {{ schemaDescription | dump | safe }},
   "reviewRating": {
     "@type": "Rating",
-    "ratingValue": {{ (rating | default(5)) | int }},
+    "ratingValue": {{ rating }},
     "bestRating": 5
   },
   "author": {
@@ -70,7 +71,6 @@
   {% endif %}
 }
 </script>
-{% endif %}
 {% endif %}
 
 {% if (schema and schema.enableFaqSchema != false and faq and faq.length) or (not schema and faq and faq.length) %}
