@@ -16,10 +16,12 @@
 
   <meta name="description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}{{ description | default(site.site.description) }}{% endif %}">
 
-  <link rel="canonical" href="{% if seo and seo.canonical %}{{ seo.canonical }}{% elseif canonical %}{{ canonical }}{% else %}{{ site.site.url }}{{ page.url }}{% endif %}">
+  {% set canonicalUrl = seo.canonical if seo and seo.canonical else (canonical if canonical else site.site.url + page.url) %}
+  <link rel="canonical" href="{{ canonicalUrl }}">
 
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://5kmvp.com{{ page.url }}">
+  {% set isArticlePage = type and title %}
+  <meta property="og:type" content="{% if isArticlePage %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ canonicalUrl }}">
   <meta property="og:title" content="{% if seo and seo.title %}{{ seo.title }}{% else %}{{ title }}{% endif %}">
   <meta property="og:description" content="{% if seo and seo.description %}{{ seo.description }}{% else %}{{ description | default(site.site.description) }}{% endif %}">
   {% set fallbackImageUrl = image.url if image and image.url else image %}
