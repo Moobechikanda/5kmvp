@@ -9,7 +9,7 @@
     "start": "npm run dev",
     "build:css": "tailwindcss -i ./src/styles/input.css -o ./src/assets/css/styles.css --minify",
     "build": "npm run build:css && eleventy",
-    "postbuild": "npx pagefind --source _site",
+    "postbuild": "npx pagefind --site _site",
     "clean": "rm -rf _site"
   },
   "devDependencies": {
