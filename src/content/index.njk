@@ -33,7 +33,7 @@ permalink: /index.html
     <h2 class="mb-8 text-2xl font-bold">Latest Articles</h2>
 
     <div class="grid gap-6 md:grid-cols-3">
-      {% for article in collections.articles | reverse | slice(0, 6) %}
+      {% for article in collections.articles | slice(0, 6) %}
       <article class="group relative overflow-hidden rounded-xl border bg-card transition-all hover:shadow-lg">
         <a href="{{ article.url }}">
           {% if article.data.image %}
