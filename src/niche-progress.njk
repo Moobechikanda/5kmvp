@@ -1,0 +1,83 @@
+---
+layout: base.njk
+title: Niche Research & Progress | 5kmvp
+description: See how 5kmvp evaluates niches, protects the site's existing backlinks, and measures the results before choosing affiliate programmes.
+permalink: /niche-progress/
+---
+<main class="container mx-auto max-w-5xl px-4 py-12">
+  <header class="mb-10 max-w-3xl">
+    <p class="mb-3 text-sm font-semibold uppercase tracking-wider text-primary">Transparent growth research</p>
+    <h1 class="mb-4 text-4xl font-bold tracking-tight">How 5kmvp chooses what to write about</h1>
+    <p class="text-lg text-gray-600">We don't pick a niche because it is fashionable. The engine compares real demand, competition, commercial intent and audience problems, then checks whether a topic fits the existing backlinks of this second-hand domain.</p>
+  </header>
+  <section class="mb-8 rounded-2xl border bg-white p-6 shadow-sm">
+    <h2 class="mb-3 text-2xl font-semibold">Current engine decision</h2>
+    <p id="niche-status" class="text-gray-600" aria-live="polite">Loading the latest decision…</p>
+    <div id="niche-decision" class="mt-5 space-y-4"></div>
+  </section>
+  <section class="mb-8 grid gap-5 md:grid-cols-2">
+    <article class="rounded-2xl border p-6">
+      <h2 class="mb-2 text-xl font-semibold">How niches are validated</h2>
+      <p class="text-gray-600">The engine applies the 116-point scorecard from its affiliate niche selection guide, including search demand, keyword difficulty, commercial intent, page-one competition, content quality, programme availability, commission potential, trend, audience pain and topical depth.</p>
+    </article>
+    <article class="rounded-2xl border p-6">
+      <h2 class="mb-2 text-xl font-semibold">How existing backlinks are protected</h2>
+      <p class="text-gray-600">Before a niche is selected, the engine compares it with the imported backlink profile. Important old destination URLs are recorded for restoration with genuinely relevant resources. Unrelated backlinks are never treated as a reason to publish off-topic content.</p>
+    </article>
+  </section>
+  <section class="rounded-2xl border p-6">
+    <h2 class="mb-2 text-xl font-semibold">When affiliate links are added</h2>
+    <p class="text-gray-600">Affiliate programmes are considered only after a content test has produced enough traffic and engagement evidence. The engine will report the results, recommend suitable programmes, and track commission and cookie terms once a programme is approved and connected.</p>
+    <p class="mt-3 text-sm text-gray-500">Traffic numbers appear here only after verified measurement data is connected and synced. No traffic, ranking or income figures are estimated or invented.</p>
+  </section>
+</main>
+<script>
+(() => {
+  const status = document.getElementById("niche-status");
+  const root = document.getElementById("niche-decision");
+  const endpoint = "/api/niche-decisions";
+  const el = (tag, cls, value) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (value !== undefined && value !== null) node.textContent = String(value);
+    return node;
+  };
+  const metric = (label, value) => {
+    const item = el("div", "rounded-lg bg-gray-50 p-3");
+    item.append(el("div", "text-xs text-gray-500", label));
+    item.append(el("div", "text-lg font-semibold", value));
+    return item;
+  };
+  fetch(endpoint, { headers: { "Accept": "application/json" } })
+    .then(response => { if (!response.ok) throw new Error("status_" + response.status); return response.json(); })
+    .then(data => {
+      root.replaceChildren();
+      if (data.status === "awaiting_validation") {
+        status.textContent = data.message;
+        return;
+      }
+      status.textContent = data.decision_date ? "Latest decision: " + new Date(data.decision_date).toLocaleDateString() : "Latest decision";
+      root.append(el("p", "leading-relaxed text-gray-700", data.decision_summary || "No public decision summary is available."));
+      const niches = Array.isArray(data.selected_niches) ? data.selected_niches : [];
+      if (!niches.length) {
+        root.append(el("p", "mt-3 text-sm text-gray-500", "No niche has passed validation yet. The engine will not force a selection."));
+      }
+      niches.forEach(niche => {
+        const card = el("article", "mt-4 rounded-xl border p-5");
+        card.append(el("h3", "text-xl font-semibold", niche.niche_name));
+        const metrics = el("div", "mt-4 grid grid-cols-2 gap-3 md:grid-cols-4");
+        metrics.append(metric("Validation score", niche.score + " / 116"));
+        metrics.append(metric("Backlink fit", niche.backlink_fit_score + " / 100"));
+        metrics.append(metric("Published articles", niche.published_articles));
+        metrics.append(metric("Search clicks", niche.clicks));
+        metrics.append(metric("Search impressions", niche.impressions));
+        metrics.append(metric("Average position", niche.average_position ?? "Not yet measured"));
+        card.append(metrics);
+        if (!niche.measurement_through) card.append(el("p", "mt-3 text-sm text-gray-500", "Search performance data is not connected or has not synced yet."));
+        root.append(card);
+      });
+      if (data.affiliate_status) root.append(el("p", "mt-4 text-sm text-gray-500", "Affiliate programme review: " + data.affiliate_status.replaceAll("_", " ") + "."));
+    })
+    .catch(() => { status.textContent = "The decision dashboard is temporarily unavailable. The research process remains in progress; please check again later."; });
+})();
+</script>
