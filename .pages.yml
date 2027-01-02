@@ -28,10 +28,10 @@ content:
         required: true
         options:
           values:
-            - guides
-            - reviews
-            - comparisons
-            - tools
+            - guide
+            - review
+            - comparison
+            - tool
 
       - name: description
         label: Excerpt / Meta Description
